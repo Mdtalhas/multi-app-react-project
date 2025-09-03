@@ -1,0 +1,42 @@
+/* src/App.css */
+nav {
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav button {
+  background: none;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #6b7280; /* gray-500 */
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  transition: color 0.3s, border-bottom-color 0.3s;
+}
+
+nav button.active {
+  font-weight: 700;
+  color: #4f46e5; /* indigo-600 */
+  border-bottom-color: #4f46e5;
+}
+
+@media (max-width: 600px) {
+  nav {
+    gap: 12px;
+    padding: 0.5rem 1rem;
+  }
+  nav button {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.9rem;
+  }
+}
